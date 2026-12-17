@@ -10,5 +10,20 @@
     "description": "vo",
     "abstract": false,
     "attributes": []
+  },
+  {
+    "name": "Buffersone",
+    "description": "buffer",
+    "abstract": false,
+    "attributes": [],
+    "relationships": {
+      "associations": [
+        {
+          "target": "VerdensarvOmråde",
+          "role": "verdensarvområde",
+          "cardinality": "1"
+        }
+      ]
+    }
   }
 ]
