@@ -1,0 +1,14 @@
+[
+  {
+    "kind": "datatype",
+    "name": "",
+    "description": "",
+    "attributes": []
+  },
+  {
+    "name": "VerdensarvOmråde",
+    "description": "vo",
+    "abstract": false,
+    "attributes": []
+  }
+]
