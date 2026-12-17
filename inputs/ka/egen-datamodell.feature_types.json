@@ -15,15 +15,16 @@
     "name": "Buffersone",
     "description": "buffer",
     "abstract": false,
-    "attributes": [],
+    "attributes": [
+      {
+        "name": "kategori",
+        "type": "CharacterString",
+        "cardinality": "0..1",
+        "description": "kat"
+      }
+    ],
     "relationships": {
-      "associations": [
-        {
-          "target": "VerdensarvOmråde",
-          "role": "verdensarvområde",
-          "cardinality": "1"
-        }
-      ]
+      "associations": []
     }
   }
 ]
